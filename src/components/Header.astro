@@ -1,0 +1,59 @@
+<header class="header">
+  <nav class="nav">
+    <a href="#inicio" class="brand">Christian Rodriguez</a>
+
+    <div class="nav-links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<style>
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--gray-300);
+  }
+
+  .nav {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .brand {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+  }
+
+  .nav-links a:hover {
+    color: var(--black);
+  }
+
+  @media (max-width: 640px) {
+    .nav-links {
+      gap: 1rem;
+      font-size: 0.85rem;
+    }
+  }
+</style>
