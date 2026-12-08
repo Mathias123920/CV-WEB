@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" fill="none">
+  <defs>
+    <g id="pcb" stroke="#111" stroke-width="1">
+      <path d="M70 0 V150 L90 170 V260 L70 280 V360"/>
+      <path d="M180 0 V90 L200 110 V210"/>
+      <path d="M300 0 V140 L330 170 V300"/>
+      <path d="M430 0 V70 L460 100 V260"/>
+      <path d="M560 0 V180 V290"/>
+      <path d="M690 0 V100 L710 120 V230 L690 250 V360"/>
+      <path d="M810 0 V150 L840 180 V290"/>
+      <path d="M930 0 V60 L960 90 V220"/>
+      <path d="M1060 0 V130 L1080 150 V320"/>
+
+      <circle cx="70" cy="360" r="4" fill="#fff"/>
+      <circle cx="200" cy="210" r="4" fill="#fff"/>
+      <circle cx="330" cy="300" r="4" fill="#fff"/>
+      <circle cx="460" cy="260" r="4" fill="#fff"/>
+      <circle cx="560" cy="290" r="4" fill="#fff"/>
+      <circle cx="690" cy="360" r="4" fill="#fff"/>
+      <circle cx="840" cy="290" r="4" fill="#fff"/>
+      <circle cx="960" cy="220" r="4" fill="#fff"/>
+      <circle cx="1080" cy="320" r="4" fill="#fff"/>
+    </g>
+  </defs>
+
+  <use href="#pcb"/>
+  <use href="#pcb" transform="translate(0 1000) scale(1 -1)"/>
+</svg>
